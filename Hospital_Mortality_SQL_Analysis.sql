@@ -212,6 +212,8 @@ FROM patient_survival.ps_data
 WHERE icu_type = 'SICU' AND bmi > 30
 ORDER BY hospital_death_prob DESC;
 
+---git i want to some faeture
+
 
 
 
